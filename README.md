@@ -26,3 +26,5 @@ if (MasRapida.isEmpty() || mediaTiempo < mejorTiempo) {
 
 
 Otra de mis dudas fue preguntarle el funcionamiento de System.nanoTime() y para qué se usaba.# Tarea-32
+
+También he recurrido a preguntar a compañeros cierta dudas de como realizar el tema de las 3 peticiones por url ya que anterior mente me daba un error por un bucle mal estructurado 
